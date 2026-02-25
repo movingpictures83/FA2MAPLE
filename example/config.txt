@@ -1,0 +1,2 @@
+Prefix plugins/FA2MAPLE/example/
+Plugin FA2MAPLE inputfile B.1.429_partial.fa outputfile B.1.429_partial.maple
